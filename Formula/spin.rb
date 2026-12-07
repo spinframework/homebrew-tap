@@ -3,23 +3,23 @@ class Spin < Formula
   homepage "https://github.com/spinframework/spin"
 
   if OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/spinframework/spin/releases/download/v4.3.0/spin-v4.3.0-macos-amd64.tar.gz"
-    sha256 "424d86ba45ab24afc4cc075490c8ceee699d1c5d4fc153eb13686b8039a3846d"
+    url "https://github.com/spinframework/spin/releases/download/v4.3.1/spin-v4.3.1-macos-amd64.tar.gz"
+    sha256 "3cdfba22f9a56dbc7e6c975b138ffc7fa9df7ff72f0775876d1a644ea8cf5987"
   end
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/spinframework/spin/releases/download/v4.3.0/spin-v4.3.0-macos-aarch64.tar.gz"
-    sha256 "8ce0a759dca9756d7651f873eaba7d2bb1e0ce5ab34ea10efe5cacdd41175fed"
+    url "https://github.com/spinframework/spin/releases/download/v4.3.1/spin-v4.3.1-macos-aarch64.tar.gz"
+    sha256 "eb54800bf26c5be2ea4b2638ec0dfaa9ba9d58b71f87c273cf25b56cf5b73f13"
   end
 
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/spinframework/spin/releases/download/v4.3.0/spin-v4.3.0-linux-amd64.tar.gz"
-    sha256 "3fa861347fa3da44f4350d937a8e3d3749b5a3309717104f858ea5c627db5ac7"
+    url "https://github.com/spinframework/spin/releases/download/v4.3.1/spin-v4.3.1-linux-amd64.tar.gz"
+    sha256 "85b092600424a874d5ec2e603e56c8264e84ae2f4d8848a350c0dfe7dd0b850b"
   end
 
   if OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/spinframework/spin/releases/download/v4.3.0/spin-v4.3.0-linux-aarch64.tar.gz"
-    sha256 "ef10953d0b1e276d0faf827900ede3f465a0a25d8248eda0be882ea624708e3c"
+    url "https://github.com/spinframework/spin/releases/download/v4.3.1/spin-v4.3.1-linux-aarch64.tar.gz"
+    sha256 "a15f457e5be8b3240d5da5502c8a71df94f0d13a18a024b9b53a6fe525e407d0"
   end
 
   def install
