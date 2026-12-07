@@ -10,7 +10,8 @@ SED_INPLACE='sed -i.bak'
 # cleanup
 trap 'rm checksums.txt **/*.bak &>/dev/null' EXIT
 
-usage() {
+usage()
+{
   echo "Usage: $0 <VERSION> [<FORMULA_PATH>]"
   echo "Updates the Spin Formula for the specified release version"
   echo "Example: $0 v3.0.0"
